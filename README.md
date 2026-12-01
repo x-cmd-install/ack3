@@ -30,8 +30,8 @@ Overall score: **3.2 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (1/10) — Found 4/21 approved changesets -- score normalized to 1
 - **Maintained** (4/10) — 4 commit(s) and 1 issue activity found in the last 90 days -- score normalized to 4
+- **Code-Review** (1/10) — Found 4/21 approved changesets -- score normalized to 1
 - **Packaging** (-1/10) — packaging workflow not detected
 
 ## Source
@@ -52,12 +52,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 2 | 1 | 0 | 3 |
-| last60d | 2026-10-01 | 0 | 0 | 4 | 1 | 2 | 3 |
-| 90d | 2026-09-01 | 0 | 0 | 5 | 1 | 4 | 3 |
-| last180d | 2026-06-03 | 0 | 1 | 6 | 1 | 5 | 3 |
-| 360d | 2025-12-05 | 0 | 2 | 6 | 2 | 7 | 14 |
-| last720d | 2024-12-10 | 0 | 4 | 7 | 10 | 8 | 76 |
+| 30d | 2026-11-01 | 0 | 0 | 2 | 1 | 0 | 3 |
+| last60d | 2026-10-02 | 0 | 0 | 4 | 1 | 2 | 3 |
+| 90d | 2026-09-02 | 0 | 0 | 5 | 1 | 4 | 3 |
+| last180d | 2026-06-04 | 0 | 1 | 6 | 1 | 5 | 3 |
+| 360d | 2025-12-06 | 0 | 2 | 6 | 2 | 7 | 14 |
+| last720d | 2024-12-11 | 0 | 4 | 7 | 10 | 8 | 76 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for ack3 lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T07:56:20Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T15:49:40Z._
