@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2027-01-01T06:29:12Z
+  collectedAt: 2027-01-02T05:51:10Z
 timeline:
   created: 2017-03-03
   lastCommit: 2026-11-15
@@ -44,7 +44,7 @@ language:
 totalBytes: 2740887
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 0
     openPR: 3
@@ -52,7 +52,7 @@ recent:
     openIssue: 1
     commit: 0
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 0
     openPR: 5
@@ -60,15 +60,15 @@ recent:
     openIssue: 1
     commit: 3
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 0
-    openPR: 7
+    openPR: 5
     closedIssue: 1
     openIssue: 3
     commit: 3
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 0
     mergedPR: 0
     openPR: 9
@@ -76,7 +76,7 @@ recent:
     openIssue: 5
     commit: 3
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 0
     mergedPR: 2
     openPR: 9
@@ -84,7 +84,7 @@ recent:
     openIssue: 8
     commit: 14
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 0
     mergedPR: 4
     openPR: 10
@@ -100,7 +100,7 @@ total:
   commit: 1049
 ---
 path: /home/runner/.x-repo/github.com/beyondgrep/ack3
-collectedAt: 2027-01-01T06:29:13Z
+collectedAt: 2027-01-02T05:51:11Z
 loc:
   Perl:
     code: 8285
